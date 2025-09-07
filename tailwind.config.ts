@@ -57,6 +57,11 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        paypal: {
+          DEFAULT: "hsl(var(--paypal))",
+          foreground: "hsl(var(--paypal-foreground))",
+          hover: "hsl(var(--paypal-hover))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",

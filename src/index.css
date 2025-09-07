@@ -29,6 +29,10 @@ All colors MUST be HSL.
     --accent: 210 40% 96.1%;
     --accent-foreground: 222.2 47.4% 11.2%;
 
+    --paypal: 214 100% 40%;
+    --paypal-foreground: 0 0% 100%;
+    --paypal-hover: 214 100% 35%;
+
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
